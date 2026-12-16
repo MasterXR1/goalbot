@@ -1,13 +1,13 @@
-# GoalTrader 4.52.0 downloads (experimental)
+# GoalTrader 4.53.0 downloads (experimental)
 
 | File | What it is |
 |---|---|
-| [GoalTrader-4.52.0-Setup.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.52.0-Setup.zip) | Windows installer, just for you, no admin needed (recommended) |
-| [GoalTrader-4.52.0-MSI.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.52.0-MSI.zip) | Windows .msi, installs for all users (admin) |
-| [GoalTrader-4.52.0-Portable.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.52.0-Portable.zip) | One portable .exe, no install |
-| [GoalTrader-4.52-Windows-Portable-Folder.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.52-Windows-Portable-Folder.zip) | Portable folder: extract, run GoalTrader.exe |
-| [GoalTrader-4.52-Web-Portable.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.52-Web-Portable.zip) | Any OS with Node.js 18+ |
+| [GoalTrader-4.53.0-Setup.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.53.0-Setup.zip) | Windows installer, just for you, no admin needed (recommended) |
+| [GoalTrader-4.53.0-MSI.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.53.0-MSI.zip) | Windows .msi, installs for all users (admin) |
+| [GoalTrader-4.53.0-Portable.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.53.0-Portable.zip) | One portable .exe, no install |
+| [GoalTrader-4.53-Windows-Portable-Folder.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.53-Windows-Portable-Folder.zip) | Portable folder: extract, run GoalTrader.exe |
+| [GoalTrader-4.53-Web-Portable.zip](https://github.com/MasterXR1/goalbot/raw/downloads/GoalTrader-4.53-Web-Portable.zip) | Any OS with Node.js 18+ |
 
-New in 4.52: 🛰 Quorum Desk — 8 maths agents vote on perpetual futures (≥5 of 8, any risk veto blocks), live L2 order-book oscillator and fills, funding / open interest / basis, practice trades with hard stops, daily session results, compounding calculator. 4.51: Auto-learn Goal Bot.
+New in 4.53: ⚡ HFT & Sentiment — market sentiment from news, Reddit, Fear & Greed, crowd votes and futures positioning; predictions tested on unseen data; high-frequency practice trading. 🤖 Bot Studio — DCA, grid, Smart Trade and signal bots (with webhook), each with a backtest. 4.52: Quorum Desk.
 
 Extract the zip before running. The Windows builds aren't code-signed: if SmartScreen warns, click More info → Run anyway. Trading carries risk; start with practice money.
